@@ -21,13 +21,14 @@ export const projects = [
   demo: "https://devburguer-interface-lovat.vercel.app/",
   backend: "https://github.com/Alegomes2/DevBurguer-Api",
 },
+// Imagens mantidas em /projects/flowai/ com os nomes antigos (flowia-*.png): os arquivos existem com esses nomes no repo.
 {
-  id: "flowai",
-  title: "FlowAI SaaS",
+  id: "gestiva",
+  title: "Gestiva",
   category: "fullstack",
-  status: "Em desenvolvimento",
+  status: "Pausado",
   description:
-    "Interface de gestão empresarial com cadastro de clientes e agenda, desenvolvida com React e TypeScript.",
+    "Plataforma SaaS de gestão empresarial (clientes e agenda), em React e TypeScript. Projeto pausado — anteriormente FlowAI SaaS — para focar no sistema de agendamento da barbearia.",
   tech: ["React", "TypeScript", "Vite", "Tailwind CSS", "Zod"],
   image: "/projects/flowai/flowia-dashboard.png",
   images: [
@@ -35,6 +36,7 @@ export const projects = [
     "/projects/flowai/flowia-clientes.png",
     "/projects/flowai/flowia-agenda.png",
   ],
+  repo: "https://github.com/Alegomes2/gestiva",
 },
 {
   id: "taskflow",
