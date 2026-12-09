@@ -21,6 +21,17 @@ export const projects = [
   demo: "https://devburguer-interface-lovat.vercel.app/",
   backend: "https://github.com/Alegomes2/DevBurguer-Api",
 },
+{
+  id: "ags-barbearia",
+  title: "AGS Barbearia — Sistema de Agendamentos",
+  category: "fullstack",
+  status: "Em desenvolvimento",
+  description:
+    "Sistema fullstack de agendamentos para barbearia: site público com fluxo de agendamento, painel administrativo (agenda, clientes/planos, relatórios) e API REST com reserva transacional sem conflitos e autenticação por papel.",
+  tech: ["Node.js", "Express", "Firebase", "Firestore", "Firebase Auth", "HTML", "CSS", "JavaScript"],
+  repo: "https://github.com/Alegomes2/ags-barbearia-api",
+  demo: "https://ags-barbearia-site.vercel.app/",
+},
 // Imagens mantidas em /projects/flowai/ com os nomes antigos (flowia-*.png): os arquivos existem com esses nomes no repo.
 {
   id: "gestiva",
@@ -50,7 +61,7 @@ export const projects = [
   images: [
     "/projects/taskflow/home.png",
     
-    
+
   ],
   repo: "https://github.com/Alegomes2/taskflow",
   demo: "https://taskflow-gules-phi.vercel.app/"
