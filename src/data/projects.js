@@ -32,7 +32,7 @@ export const projects = [
   repo: "https://github.com/Alegomes2/ags-barbearia-api",
   demo: "https://ags-barbearia-site.vercel.app/",
 },
-// Imagens mantidas em /projects/flowai/ com os nomes antigos (flowia-*.png): os arquivos existem com esses nomes no repo.
+
 {
   id: "gestiva",
   title: "Gestiva",
@@ -41,11 +41,11 @@ export const projects = [
   description:
     "Plataforma SaaS de gestão empresarial (clientes e agenda), em React e TypeScript. Projeto pausado — anteriormente FlowAI SaaS — para focar no sistema de agendamento da barbearia.",
   tech: ["React", "TypeScript", "Vite", "Tailwind CSS", "Zod"],
-  image: "/projects/flowai/flowia-dashboard.png",
+  image: "/projects/gestiva/gestiva-dashboard.png",
   images: [
-    "/projects/flowai/flowia-dashboard.png",
-    "/projects/flowai/flowia-clientes.png",
-    "/projects/flowai/flowia-agenda.png",
+    "/projects/gestiva/gestiva-dashboard.png",
+    "/projects/gestiva/gestiva-clientes.png",
+    "/projects/gestiva/gestiva-agenda.png",
   ],
   repo: "https://github.com/Alegomes2/gestiva",
 },
