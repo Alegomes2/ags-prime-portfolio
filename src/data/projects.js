@@ -45,7 +45,7 @@ export const projects = [
   category: "fullstack",
   status: "Pausado",
   description:
-    "Plataforma SaaS de gestão empresarial (clientes e agenda), em React e TypeScript. Projeto pausado — anteriormente FlowAI SaaS — para focar no sistema de agendamento da barbearia.",
+    "Plataforma SaaS de gestão empresarial para organizar clientes, agenda, financeiro e automações em uma única interface, com dashboard, formulários validados e componentes reutilizáveis.",
   tech: ["React", "TypeScript", "Vite", "Tailwind CSS", "Zod"],
   image: "/projects/gestiva/gestiva-dashboard.png",
   images: [
