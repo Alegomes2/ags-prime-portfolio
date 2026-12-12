@@ -31,6 +31,12 @@ export const projects = [
   tech: ["Node.js", "Express", "Firebase", "Firestore", "Firebase Auth", "HTML", "CSS", "JavaScript"],
   repo: "https://github.com/Alegomes2/ags-barbearia-api",
   demo: "https://ags-barbearia-site.vercel.app/",
+  image: "/projects/ags-barbearia/barbearia-site.png",
+  images: [
+    "/projects/ags-barbearia/barbearia-painel-agenda.png",
+    "/projects/ags-barbearia/barbearia-painel-clientes.png",
+    "/projects/ags-barbearia/barbearia-painel-relatorios.png",
+  ],
 },
 
 {
